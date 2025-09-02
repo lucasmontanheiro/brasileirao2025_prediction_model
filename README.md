@@ -1,4 +1,4 @@
-# Brasileirão Série A — Prediction Model (Elo + Poisson + Monte Carlo)
+# Brasileirão Série A 2025 — Prediction Model (Elo + Poisson + Monte Carlo)
 
 This project estimates **round-by-round probabilities** for:
 
